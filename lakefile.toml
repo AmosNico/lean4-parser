@@ -6,12 +6,12 @@ testDriver = "ParserTest"
 [[require]]
 name = "batteries"
 git = "https://github.com/leanprover-community/batteries"
-rev = "main"
+rev = "v4.37.0"
 
 [[require]]
 name = "UnicodeBasic"
 git = "https://github.com/fgdorais/lean4-unicode-basic"
-rev = "main"
+rev = "101d02cd841273aa3eb0103e9507813a7c99a0ab"
 
 [[lean_lib]]
 name = "Parser"
